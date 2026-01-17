@@ -1,3 +1,7 @@
+<?php
+include 'create_proses.php';
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +21,7 @@
 
         <button type="submit" name="tambah">Tambah</button>
         <a href="index.php">Kembali</a>
-        
+
 </form>
 
 </body>
